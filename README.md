@@ -1,5 +1,5 @@
-# zed-desktop-file
+# Desktop Entry Zed Extension
 
-Adds support for .desktop files in Zed.
+Adds syntax highlighting support for `.desktop` and `.directory` files in Zed
 
-Inspired by [nico-castell/desktop-file-support](https://github.com/nico-castell/desktop-file-support)
+Inspired by [nico-castell's VSCode extension](https://github.com/nico-castell/desktop-file-support) and made possible thanks to [ValdezFOmar's tree-sitter parser](https://github.com/ValdezFOmar/tree-sitter-desktop)

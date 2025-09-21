@@ -1,0 +1,8 @@
+name = "Desktop Entry"
+grammar = "desktop"
+path_suffixes = ["desktop", "directory"]
+line_comments = ["# "]
+first_line_pattern = "^\\[Desktop Entry\\]"
+brackets = [
+  { start = "[", end = "]", close = true, newline = true },
+]
